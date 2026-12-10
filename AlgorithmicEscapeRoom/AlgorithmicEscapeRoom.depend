@@ -1,0 +1,83 @@
+# depslib dependency file v1.0
+1796266694 source:c:\users\hp\onedrive\desktop\algorithmic escape room\algorithmicescaperoom\project.c
+	"game.h"
+
+1795145575 c:\raylib\raylib\src\raylib.h
+	<stdarg.h>
+	<stdbool.h>
+
+1796327764 c:\users\hp\onedrive\desktop\algorithmic escape room\algorithmicescaperoom\mazes.h
+
+1796266750 source:c:\users\hp\onedrive\desktop\algorithmic escape room\algorithmicescaperoom\game.c
+	"game.h"
+
+1796327764 c:\users\hp\onedrive\desktop\algorithmic escape room\algorithmicescaperoom\game.h
+	"raylib.h"
+	"mazes.h"
+
+1796266620 source:c:\users\hp\onedrive\desktop\algorithmic escape room\algorithmicescaperoom\player.c
+	"game.h"
+
+1796266951 source:c:\users\hp\onedrive\desktop\algorithmic escape room\algorithmicescaperoom\maze.c
+	<stddef.h>
+	"game.h"
+
+1796845481 source:c:\users\hp\onedrive\desktop\new folder (2)\algorithmicescaperoom\maze.c
+	<stddef.h>
+	<stdlib.h>
+	"game.h"
+
+1796845714 c:\users\hp\onedrive\desktop\new folder (2)\algorithmicescaperoom\game.h
+	"raylib.h"
+	"mazes.h"
+
+1796845461 c:\users\hp\onedrive\desktop\new folder (2)\algorithmicescaperoom\mazes.h
+
+1796641680 source:c:\users\hp\onedrive\desktop\new folder (2)\algorithmicescaperoom\player.c
+	"game.h"
+
+1796710585 source:c:\users\hp\onedrive\desktop\new folder (2)\algorithmicescaperoom\game.c
+	"score.h"
+	"game.h"
+
+1796710189 c:\users\hp\onedrive\desktop\new folder (2)\algorithmicescaperoom\score.h
+
+1796849046 source:c:\users\hp\onedrive\desktop\new folder (2)\algorithmicescaperoom\project.c
+	"score.h"
+	"game.h"
+	"mazes.h"
+	<stdlib.h>
+	<time.h>
+
+1796710160 source:c:\users\hp\onedrive\desktop\new folder (2)\algorithmicescaperoom\score.c
+	"score.h"
+
+1796904566 source:c:\users\hp\onedrive\desktop\new folder (5)\algorithmicescaperoom\game.c
+	"game.h"
+	"score.h"
+
+1796945450 c:\users\hp\onedrive\desktop\new folder (5)\algorithmicescaperoom\game.h
+	"raylib.h"
+	"mazes.h"
+
+1796904566 c:\users\hp\onedrive\desktop\new folder (5)\algorithmicescaperoom\mazes.h
+
+1796904566 c:\users\hp\onedrive\desktop\new folder (5)\algorithmicescaperoom\score.h
+
+1796946841 source:c:\users\hp\onedrive\desktop\new folder (5)\algorithmicescaperoom\maze.c
+	<stdlib.h>
+	<string.h>
+	"game.h"
+
+1796904566 source:c:\users\hp\onedrive\desktop\new folder (5)\algorithmicescaperoom\player.c
+	"game.h"
+
+1796904566 source:c:\users\hp\onedrive\desktop\new folder (5)\algorithmicescaperoom\score.c
+	"score.h"
+
+1796944607 source:c:\users\hp\onedrive\desktop\new folder (5)\algorithmicescaperoom\project.c
+	<stdlib.h>
+	<time.h>
+	"game.h"
+	"score.h"
+
