@@ -4,11 +4,11 @@
 #include "raylib.h"
 #include "mazes.h"
 
-// ---------- Window ----------
+//Window
 #define SCREEN_WIDTH 900
 #define SCREEN_HEIGHT 600
 
-// ---------- Main maze ----------
+// Main maze 
 #define ROWS 33
 #define COLS 33
 #define CELL_SIZE 15
@@ -21,14 +21,14 @@
 #define EXIT_ROW 31
 #define EXIT_COL 31
 
-// ---------- Challenge mazes ----------
+// Challenge mazes 
 #define CH_CELL 15
 #define CH_X ((SCREEN_WIDTH - (MAX_CH_COLS * CH_CELL)) / 2)
 #define CH_Y 100
 
 #define CHALLENGE_TIME 30.0f
 
-// ---------- Game rules ----------
+// Game rules
 #define TOTAL_LIVES 3
 #define MAX_LIVES 5          // hearts cannot push lives above this
 #define TOTAL_DOORS 5
